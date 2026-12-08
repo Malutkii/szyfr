@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a08">
+  <meta name="description" content="Poznaj historię szyfru ADFGVX, jego zasady działania i wypróbuj interaktywne laboratorium kryptograficzne.">
+  <title>Tajne Laboratorium ADFGVX — szyfr z Wielkiej Wojny</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      document.documentElement.dataset.motyw = localStorage.getItem('adfgvx-motyw') || 'noc';
+    } catch (blad) {
+      document.documentElement.dataset.motyw = 'noc';
+    }
+  </script>
+</head>
+<body>
+  <div class="ziarno" aria-hidden="true"></div>
+  <div class="pasek-postepu" aria-hidden="true"><span id="postep-strony"></span></div>
+  <header class="nawigacja" id="gora">
+    <a class="znak-marki" href="#gora" aria-label="Tajne Laboratorium ADFGVX — początek strony">
+      <span class="znak-marki__symbol">⌘</span>
+      <span>TAJNE LABORATORIUM <b>ADFGVX</b></span>
+    </a>
+    <nav class="nawigacja__linki" id="menu-glowne" aria-label="Nawigacja główna">
+      <a href="#historia">Historia</a><a href="#zasada">Zasada działania</a><a href="#laboratorium">Laboratorium</a><a href="#quiz">Sprawdź się</a>
+    </nav>
+    <div class="nawigacja__narzedzia">
+      <button class="przycisk-ikony" id="przelacz-motyw" type="button" aria-label="Przełącz na tryb dzienny" title="Zmień motyw">
+        <i data-lucide="sun" class="ikona-sloneczna"></i><i data-lucide="moon" class="ikona-ksiezycowa"></i>
+      </button>
+      <button class="przycisk-ikony menu-przycisk" id="przelacz-menu" type="button" aria-label="Otwórz menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="bohater" aria-labelledby="tytul-glowny">
+      <div class="bohater__siatka" aria-hidden="true"></div>
+      <div class="bohater__znaki" aria-hidden="true" id="znaki-tla"></div>
+      <div class="bohater__tresc">
+        <div class="etykieta"><span class="etykieta__kropka"></span> ARCHIWUM ŁĄCZNOŚCI · 1918</div>
+        <p class="nadtytul">TAJNE LABORATORIUM ADFGVX</p>
+        <h1 id="tytul-glowny">Sześć liter.<br><em>Nieskończony</em> szyfr.</h1>
+        <p class="bohater__opis">Poznaj jeden z najbardziej niezwykłych szyfrów wojskowych I wojny światowej. System, który zamieniał znaki w ciągi sześciu liter i ukrywał wiadomości za pomocą dwóch niezależnych mechanizmów kryptograficznych.</p>
+        <div class="bohater__dzialania">
+          <a class="przycisk przycisk--zloty" href="#historia">Odkryj tajemnicę <i data-lucide="arrow-down-right"></i></a>
+          <a class="przycisk przycisk--obrys" href="#laboratorium"><i data-lucide="scan-line"></i> Uruchom laboratorium</a>
+        </div>
+        <div class="bohater__stopka">
+          <span><i data-lucide="map-pin"></i> FRONT ZACHODNI, 1918</span>
+          <span><i data-lucide="lock-keyhole"></i> DEKLASYFIKACJA: JAWNE</span>
+        </div>
+      </div>
+      <div class="bohater__wizualizacja" aria-label="Sześć symboli szyfru: A, D, F, G, V, X">
+        <div class="orbita orbita--zewnetrzna"></div><div class="orbita orbita--wewnetrzna"></div>
+        <div class="orbita__srodek"><span>Σ</span><small>ALFABET<br>SZYFRU</small></div>
+        <span class="orbita__litera orbita__litera--a">A</span><span class="orbita__litera orbita__litera--d">D</span>
+        <span class="orbita__litera orbita__litera--f">F</span><span class="orbita__litera orbita__litera--g">G</span>
+        <span class="orbita__litera orbita__litera--v">V</span><span class="orbita__litera orbita__litera--x">X</span>
+        <span class="wizualizacja__wspolrzedne">[ 01 : 10 : 04 ]</span>
+      </div>
+      <a class="przewijanie" href="#historia"><span></span> PRZEWIŃ, ABY ODKRYĆ</a>
+    </section>
+
+    <section class="sekcja sekcja--historia" id="historia">
+      <div class="kontener">
+        <div class="naglowek-sekcji naglowek-sekcji--split">
+          <div><p class="nadtytul">01 / KONTEKST HISTORYCZNY</p><h2>Wojna, w której<br>informacja <em>była bronią.</em></h2></div>
+          <p class="naglowek-sekcji__opis">W 1918 roku niemiecka armia potrzebowała szybkiego sposobu przesyłania rozkazów przez eter. ADFGVX miał utrudnić ich przechwycenie — nie uczynić je niemożliwymi do odczytania.</p>
+        </div>
+        <div class="historia-uklad">
+          <div class="historia-uklad__tekst">
+            <p>W czasie I wojny światowej łączność radiowa pozwalała przekazywać rozkazy bez przewodów, ale każda transmisja mogła zostać przechwycona. Armie stosowały więc szyfry, by ukryć treść komunikatów.</p>
+            <p>Niemiecki system <strong>ADFGX</strong> pojawił się w marcu 1918 roku. Wkrótce rozszerzono go do <strong>ADFGVX</strong>: szósty symbol umożliwił użycie kwadratu 6 × 6, mieszczącego litery i cyfry. Do podstawienia dodano kolumnową transpozycję.</p>
+            <div class="cytat-karta"><span class="cytat-karta__znak">“</span><p>To nie jeden zamek, lecz dwa różne mechanizmy, połączone w jeden szyfr.</p><span class="cytat-karta__podpis">ZASADA KONSTRUKCJI · NIE CYTAT HISTORYCZNY</span></div>
+          </div>
+          <div class="os-czasu" aria-label="Interaktywna oś czasu szyfru ADFGVX">
+            <div class="os-czasu__linia"></div>
+            <button class="punkt-czasu aktywny" type="button" data-rozdzial="czas-marzec"><span class="punkt-czasu__data">MARZEC 1918</span><span class="punkt-czasu__kropka"></span><span class="punkt-czasu__nazwa">ADFGX</span></button>
+            <button class="punkt-czasu" type="button" data-rozdzial="czas-czerwiec"><span class="punkt-czasu__data">WIOSNA 1918</span><span class="punkt-czasu__kropka"></span><span class="punkt-czasu__nazwa">ADFGVX</span></button>
+            <button class="punkt-czasu" type="button" data-rozdzial="czas-analiza"><span class="punkt-czasu__data">CZERWIEC 1918</span><span class="punkt-czasu__kropka"></span><span class="punkt-czasu__nazwa">ANALIZA</span></button>
+            <div class="os-czasu__opis" id="opis-czasu" aria-live="polite">ADFGX — pięć symboli, kwadrat 5 × 5 i 25 pól. Wariant nie obejmował cyfr.</div>
+          </div>
+        </div>
+        <div class="pas-faktow">
+          <div><span class="pas-faktow__liczba">06</span><span>symboli w alfabecie<br>szyfrującym</span></div>
+          <div><span class="pas-faktow__liczba">36</span><span>pól kwadratu<br>Polibiusza</span></div>
+          <div><span class="pas-faktow__liczba">02</span><span>etapy<br>przekształcenia</span></div>
+          <div><span class="pas-faktow__liczba">1918</span><span>rok użycia<br>na froncie</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--zasada" id="zasada">
+      <div class="kontener">
+        <div class="naglowek-sekcji naglowek-sekcji--center">
+          <p class="nadtytul">02 / MECHANIZM SZYFRU</p><h2>Dwa etapy.<br><em>Jedna wiadomość.</em></h2>
+          <p class="naglowek-sekcji__opis">Najpierw każda litera otrzymuje współrzędne. Potem te współrzędne zmieniają kolejność zgodnie z kluczem.</p>
+        </div>
+        <div class="etapy">
+          <article class="etap">
+            <span class="etap__numer">01</span><div class="etap__ikona"><i data-lucide="grid-2x2"></i></div>
+            <p class="nadtytul">PODSTAWIENIE</p><h3>Kwadrat Polibiusza</h3>
+            <p>Każdy znak z alfabetu 36-znakowego zastępujemy parą symboli. Pierwszy wskazuje wiersz, drugi — kolumnę.</p>
+            <div class="etap__przyklad"><span>A</span><i data-lucide="arrow-right"></i><span class="monospace">AA</span><small>wiersz A · kolumna A</small></div>
+          </article>
+          <div class="etapy__lacze" aria-hidden="true"><span></span><i data-lucide="arrow-right"></i><span></span></div>
+          <article class="etap etap--zloty">
+            <span class="etap__numer">02</span><div class="etap__ikona"><i data-lucide="columns-3"></i></div>
+            <p class="nadtytul">TRANSPOZYCJA</p><h3>Kolumny i klucz</h3>
+            <p>Powstały ciąg wpisujemy w wiersze. Kolumny odczytujemy w kolejności liter klucza — powtarzające się litery rozstrzyga kolejność ich wystąpienia.</p>
+            <div class="etap__przyklad"><span class="monospace">TAJNY</span><i data-lucide="arrow-right"></i><span>J → A → N → T → Y</span><small>kolejność odczytu kolumn</small></div>
+          </article>
+        </div>
+        <div class="kwadrat-wprowadzenie">
+          <div><p class="nadtytul">KWADRAT 6 × 6</p><h3>36 znaków.<br>Jedna współrzędna dla każdego.</h3><p>Wiersze i kolumny oznaczają te same symbole: A, D, F, G, V, X. Kliknij pole, aby sprawdzić jego współrzędne.</p><a class="tekstowy-link" href="#kwadrat">Otwórz interaktywny kwadrat <i data-lucide="arrow-up-right"></i></a></div>
+          <div class="mini-kwadrat" aria-label="Podgląd kwadratu Polibiusza"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--matematyka" id="matematyka">
+      <div class="kontener matematyka-uklad">
+        <div><p class="nadtytul">03 / ZAPIS FORMALNY</p><h2>Precyzja<br><em>w każdym znaku.</em></h2><p class="matematyka-tekst">Niech alfabet szyfru składa się z sześciu symboli. Podstawienie przypisuje każdemu znakowi wejściowemu parę współrzędnych.</p>
+          <div class="legenda"><div><b>P</b><span>alfabet wejściowy<br>(A–Z, 0–9)</span></div><div><b>r(x)</b><span>oznaczenie wiersza<br>znaku x</span></div><div><b>c(x)</b><span>oznaczenie kolumny<br>znaku x</span></div></div>
+        </div>
+        <div class="wzory">
+          <div class="wzor"><span class="wzor__etykieta">ALFABET SZYFRU</span><div class="matematyka" data-math="\Sigma = \{A,D,F,G,V,X\}"></div></div>
+          <div class="wzor"><span class="wzor__etykieta">PODSTAWIENIE</span><div class="matematyka" data-math="S : P \rightarrow \Sigma^2"></div><div class="matematyka" data-math="S(x) = \big(r(x),\,c(x)\big)"></div></div>
+          <div class="wzor wzor--przyklad"><span class="wzor__etykieta">PRZYKŁAD · ZNAK A</span><div class="matematyka" data-math="S(A) = (A,A) = \texttt{AA}"></div><p>Pierwsze A oznacza wiersz, drugie A — kolumnę. Znak w lewym górnym rogu kwadratu otrzymuje współrzędne AA.</p></div>
+          <div class="wzor"><span class="wzor__etykieta">TRANSPOZYCJA KOLUMNOWA</span><div class="matematyka" data-math="C = T_K\!\left(S(x_1)S(x_2)\cdots S(x_n)\right)"></div><p>Operator <i>T<sub>K</sub></i> przestawia znaki według kolumn wyznaczonych przez klucz K. Nie zmienia znaków — zmienia ich kolejność.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--narzedzia" id="kwadrat">
+      <div class="kontener">
+        <div class="naglowek-sekcji naglowek-sekcji--split">
+          <div><p class="nadtytul">04 / NARZĘDZIE BADAWCZE</p><h2>Kwadrat<br><em>Polibiusza.</em></h2></div>
+          <p class="naglowek-sekcji__opis">Wpisz literę lub cyfrę albo wybierz pole bezpośrednio. Podświetlone osie pokażą współrzędne używane w szyfrze.</p>
+        </div>
+        <div class="tablica-panel">
+          <div class="tablica-panel__glowka"><span class="status status--aktywny">TABLICA AKTYWNA</span><span class="monospace">UKŁAD 06 × 06</span></div>
+          <div class="tablica-panel__tresc">
+            <div class="kwadrat-ramka"><div class="kwadrat-podpis kwadrat-podpis--gora"></div><div class="kwadrat-podpis kwadrat-podpis--bok"></div><div class="kwadrat-interaktywny" id="kwadrat-interaktywny" role="grid" aria-label="Interaktywny kwadrat Polibiusza"></div></div>
+            <div class="kwadrat-info">
+              <label for="szukaj-znaku">ZNAJDŹ ZNAK</label>
+              <div class="pole-wyszukiwania"><input id="szukaj-znaku" type="text" maxlength="2" placeholder="np. A lub 7" autocomplete="off"><button id="wyczysc-wyszukiwanie" type="button" aria-label="Wyczyść wyszukiwanie"><i data-lucide="x"></i></button></div>
+              <p class="pomoc">Alfabet: A–Z oraz cyfry 0–9.</p>
+              <div class="wspolrzedne-karta"><span class="nadtytul">WSPÓŁRZĘDNE ZNAKU</span><div class="wspolrzedne-karta__wynik" id="wynik-wspolrzednych" aria-live="polite">— <span>→ — —</span></div><p id="komunikat-kwadratu">Wybierz znak lub pole kwadratu.</p></div>
+              <div class="symbol-legendy"><span class="symbol-legendy__punkt"></span> Wiersz <span id="wiersz-wynik">—</span><span class="symbol-legendy__punkt symbol-legendy__punkt--drugi"></span> Kolumna <span id="kolumna-wynik">—</span></div>
+            </div>
+          </div>
+          <p class="tablica-panel__stopka">RZĄD ZNAKÓW W TYM DEMONSTRATORZE: A–Z, NASTĘPNIE 0–9</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--szyfrator" id="laboratorium">
+      <div class="kontener">
+        <div class="naglowek-sekcji">
+          <p class="nadtytul">05 / STANOWISKO SZYFRUJĄCE</p><h2>Twoja wiadomość.<br><em>Twoja operacja.</em></h2>
+          <p class="naglowek-sekcji__opis">Wybierz tryb, wprowadź tekst i klucz. Każda zmiana danych lub znaków zostanie jawnie opisana.</p>
+        </div>
+        <div class="szyfrator">
+          <div class="szyfrator__wejscie">
+            <div class="przelacz-trybu" role="group" aria-label="Tryb szyfratora">
+              <button type="button" class="tryb-przycisk aktywny" data-tryb="szyfruj"><i data-lucide="lock-keyhole"></i> Szyfruj</button>
+              <button type="button" class="tryb-przycisk" data-tryb="odszyfruj"><i data-lucide="lock-keyhole-open"></i> Odszyfruj</button>
+            </div>
+            <label for="wiadomosc">WIADOMOŚĆ <span id="licznik-znakow">0 znaków</span></label>
+            <textarea id="wiadomosc" rows="5" spellcheck="false" placeholder="Wpisz wiadomość do zaszyfrowania…"></textarea>
+            <div class="szyfrator__pola">
+              <div><label for="klucz">KLUCZ TRANSPOSYCYJNY</label><input id="klucz" type="text" value="TAJNY" autocomplete="off" spellcheck="false"></div>
+              <button class="przycisk przycisk--mini" id="wczytaj-przyklad" type="button"><i data-lucide="file-input"></i> Wczytaj przykład</button>
+            </div>
+            <p class="zasady-wiadomosci"><i data-lucide="info"></i> Obsługiwane: A–Z i 0–9. Polskie znaki są sprowadzane do liter podstawowych. Spacje i interpunkcja są pomijane, a ich pominięcie zgłaszane. Szyfrogram zawiera wyłącznie A, D, F, G, V, X.</p>
+            <div class="szyfrator__dzialania">
+              <button class="przycisk przycisk--zloty" id="wykonaj-operacje" type="button"><i data-lucide="sparkles"></i><span>Szyfruj wiadomość</span></button>
+              <button class="przycisk przycisk--obrys" id="wyczysc-formularz" type="button"><i data-lucide="trash-2"></i> Wyczyść</button>
+            </div>
+            <div class="komunikat" id="komunikat-szyfratora" role="status" aria-live="polite"></div>
+          </div>
+          <div class="szyfrator__wynik">
+            <div class="wynik__naglowek"><span class="status status--gotowy" id="status-wyniku">OCZEKUJE NA DANE</span><button class="przycisk-ikony" id="kopiuj-wynik" type="button" aria-label="Skopiuj wynik" title="Skopiuj wynik"><i data-lucide="copy"></i></button></div>
+            <p class="nadtytul">WYNIK OPERACJI</p>
+            <output class="wynik__tekst" id="wynik-szyfratora" aria-live="polite">Tutaj pojawi się wynik</output>
+            <div class="wynik__metryki"><div><span>WEJŚCIE</span><b id="metryka-wejscie">—</b></div><div><span>WSPÓŁRZĘDNE</span><b id="metryka-wspolrzedne">—</b></div><div><span>KLUCZ</span><b id="metryka-klucz">—</b></div></div>
+            <div class="wynik__klucz"><i data-lucide="shield-check"></i><span>Obliczenia wykonywane lokalnie w przeglądarce.</span></div>
+          </div>
+        </div>
+        <div class="podglad-przeplywu">
+          <div class="podglad-przeplywu__tytul"><span class="nadtytul">SCHEMAT OPERACJI</span><span class="monospace">ADFGVX / 02 ETAPY</span></div>
+          <div class="przeplyw"><span>TEKST JAWNY</span><i data-lucide="arrow-right"></i><span>PODSTAWIENIE</span><i data-lucide="arrow-right"></i><span class="monospace">ADFGVX</span><i data-lucide="arrow-right"></i><span>TRANSPOZYCJA</span><i data-lucide="arrow-right"></i><span>SZYFROGRAM</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--demonstracja" id="demonstracja">
+      <div class="kontener">
+        <div class="naglowek-sekcji naglowek-sekcji--split">
+          <div><p class="nadtytul">06 / ROZBIÓR WIADOMOŚCI</p><h2>Zobacz szyfr<br><em>krok po kroku.</em></h2></div>
+          <p class="naglowek-sekcji__opis">Prześledź działanie obu warstw na krótkiej wiadomości. Wpisz własny przykład w szyfratorze, aby zaktualizować pokaz.</p>
+        </div>
+        <div class="demonstracja">
+          <div class="demonstracja__lewa"><div class="demonstracja__licznik"><span id="numer-kroku">01</span><span>/ 05</span></div><div class="demonstracja__linia"></div><p class="nadtytul" id="etykieta-kroku">TEKST JAWNY</p><h3 id="tytul-kroku">Wiadomość zaczyna podróż.</h3><p id="opis-kroku">Wybieramy krótki tekst bez spacji. W szyfratorze polskie znaki są jawnie zamieniane na podstawowe, a znaki spoza alfabetu pomijane z ostrzeżeniem.</p><div class="demonstracja__nawigacja"><button class="przycisk-ikony" id="krok-wstecz" type="button" aria-label="Poprzedni krok"><i data-lucide="arrow-left"></i></button><button class="przycisk-ikony" id="krok-dalej" type="button" aria-label="Następny krok"><i data-lucide="arrow-right"></i></button><button class="przycisk przycisk--mini" id="odtworz-kroki" type="button"><i data-lucide="play"></i> Odtwórz</button><button class="przycisk-ikony" id="zatrzymaj-kroki" type="button" aria-label="Zatrzymaj animację"><i data-lucide="pause"></i></button><button class="przycisk-ikony" id="resetuj-kroki" type="button" aria-label="Zresetuj pokaz"><i data-lucide="rotate-ccw"></i></button></div></div>
+          <div class="demonstracja__prawa"><div class="demonstracja__plansza"><span class="plansza__etykieta" id="etykieta-planszy">KOMUNIKAT</span><div class="plansza__zawartosc" id="zawartosc-planszy" aria-live="polite"></div><div class="plansza__stopka"><span id="stopka-planszy">WIADOMOŚĆ ŹRÓDŁOWA</span><span class="monospace">POKAZ 01.0</span></div></div><div class="kropki-krokow" id="kropki-krokow" aria-label="Postęp pokazu"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--analiza" id="analiza">
+      <div class="kontener analiza-uklad">
+        <div class="analiza-uklad__wstep"><p class="nadtytul">07 / GRANICE OCHRONY</p><h2>Każdy szyfr<br>zostawia <em>ślad.</em></h2><p>ADFGVX łączy podstawienie z przestawieniem, ale zachowuje strukturę statystyczną języka. To historyczny szyfr — nie współczesna metoda ochrony danych.</p><div class="ostrzezenie"><i data-lucide="triangle-alert"></i><span>Nie używaj ADFGVX do ochrony prawdziwych, poufnych informacji.</span></div></div>
+        <div class="analiza-uklad__tresc">
+          <button class="analiza-punkt aktywny" type="button" data-analiza="czestotliwosc"><span>01</span><span><b>Częstotliwość symboli</b><small>Każdy znak jawny wnosi do szyfrogramu parę symboli. Rozkład częstości nie znika.</small></span><i data-lucide="arrow-up-right"></i></button>
+          <button class="analiza-punkt" type="button" data-analiza="klucz"><span>02</span><span><b>Długość klucza</b><small>Długość i powtarzalność klucza wpływają na układ kolumn oraz widoczne wzorce.</small></span><i data-lucide="arrow-up-right"></i></button>
+          <button class="analiza-punkt" type="button" data-analiza="wzorce"><span>03</span><span><b>Powtarzające się wzorce</b><small>Powtórzenia w tekście i symbolach mogą dostarczyć wskazówek o podstawieniu.</small></span><i data-lucide="arrow-up-right"></i></button>
+          <button class="analiza-punkt" type="button" data-analiza="historycznie"><span>04</span><span><b>Analiza historyczna</b><small>Kryptolodzy, w tym francuski oficer Georges Painvin, analizowali niemieckie szyfrogramy ADFGVX w 1918 roku.</small></span><i data-lucide="arrow-up-right"></i></button>
+          <div class="analiza-modul"><div><span class="nadtytul" id="tytul-analizy">ROZKŁAD ZNAKÓW SZYFRU</span><span class="monospace" id="licznik-analizy">PRÓBKA: ADFGVX</span></div><div class="wykres" id="wykres-czestotliwosci" aria-label="Interaktywny wykres częstości symboli"></div><p id="opis-analizy">Wybierz analizę powyżej. Wykres pokazuje, jak często występuje każdy z sześciu symboli w próbce szyfrogramu.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--quiz" id="quiz">
+      <div class="kontener quiz-uklad">
+        <div class="quiz-uklad__opis"><p class="nadtytul">08 / SPRAWDŹ SWOJĄ WIEDZĘ</p><h2>Czy znasz<br><em>tajny alfabet?</em></h2><p>Osiem pytań o historii, mechanizmie i ograniczeniach ADFGVX. Jedno pytanie na raz — odpowiedź otrzymasz od razu.</p><div class="quiz-uklad__pieczec"><i data-lucide="badge-check"></i><span>8 PYTAŃ<br>BEZ LIMITU CZASU</span></div></div>
+        <div class="quiz-panel" id="quiz-panel">
+          <div class="quiz-panel__naglowek"><span class="status status--aktywny" id="quiz-status">PYTANIE 01 / 08</span><span class="monospace" id="quiz-punkty">WYNIK: 0</span></div>
+          <div class="quiz-postep"><span id="quiz-postep"></span></div>
+          <div id="quiz-zawartosc"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--ciekawostki" id="ciekawostki">
+      <div class="kontener">
+        <div class="naglowek-sekcji naglowek-sekcji--split"><div><p class="nadtytul">09 / NOTATKI Z ARCHIWUM</p><h2>Małe szczegóły.<br><em>Wielka różnica.</em></h2></div><p class="naglowek-sekcji__opis">Kilka faktów, które pomagają odróżnić konstrukcję szyfru od legend, które narosły wokół kryptografii wojennej.</p></div>
+        <div class="ciekawostki">
+          <article class="ciekawostka ciekawostka--duza"><span class="ciekawostka__numer">01 / ALFABET</span><div class="ciekawostka__grafika ciekawostka__grafika--litery"><span>A</span><span>D</span><span>F</span><span>G</span><span>V</span><span>X</span></div><h3>Litery wybrano nieprzypadkowo.</h3><p>Symbole A, D, F, G, V, X różnią się wyraźnie także w alfabecie Morse’a. To ograniczało ryzyko pomyłek przy telegrafowaniu.</p></article>
+          <article class="ciekawostka"><span class="ciekawostka__numer">02 / POJEMNOŚĆ</span><div class="ciekawostka__grafika ciekawostka__grafika--liczba">36<small>POLA</small></div><h3>Jedna tablica mieści cały zestaw.</h3><p>Kwadrat 6 × 6 zawiera 26 liter i 10 cyfr, czyli wszystkie 36 znaków alfabetu przyjętego w tym wariancie.</p></article>
+          <article class="ciekawostka"><span class="ciekawostka__numer">03 / KONSTRUKCJA</span><div class="ciekawostka__grafika ciekawostka__grafika--etapy"><i data-lucide="replace"></i><i data-lucide="arrow-right"></i><i data-lucide="columns-3"></i></div><h3>Dwa szyfry w jednym.</h3><p>Podstawienie rozbija znaki na pary, a transpozycja zmienia kolejność. Każda warstwa pełni inną funkcję.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sekcja sekcja--podsumowanie" id="podsumowanie">
+      <div class="kontener podsumowanie">
+        <div class="podsumowanie__glowka"><p class="nadtytul">10 / RAPORT KOŃCOWY</p><h2>Wiedza jest<br>najlepszym <em>kluczem.</em></h2></div>
+        <div class="podsumowanie__lista"><p><i data-lucide="check"></i> ADFGVX łączy podstawienie i transpozycję.</p><p><i data-lucide="check"></i> Wykorzystuje kwadrat Polibiusza 6 × 6.</p><p><i data-lucide="check"></i> Koduje litery i cyfry za pomocą sześciu symboli.</p><p><i data-lucide="check"></i> Do transpozycji używa klucza kolumnowego.</p><p><i data-lucide="check"></i> To ważny element historii kryptografii wojskowej.</p><p><i data-lucide="triangle-alert"></i> Nie zapewnia współczesnego poziomu bezpieczeństwa.</p></div>
+        <p class="podsumowanie__haslo">„Najtrudniejsze do odczytania wiadomości zaczynają się od najprostszych znaków.”</p>
+      </div>
+    </section>
+  </main>
+  <footer class="stopka"><a class="znak-marki" href="#gora"><span class="znak-marki__symbol">⌘</span><span>TAJNE LABORATORIUM <b>ADFGVX</b></span></a><span>MATERIAŁ EDUKACYJNY · HISTORIA I KRYPTOGRAFIA</span><a href="#gora">WRÓĆ NA POCZĄTEK ↑</a></footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>
